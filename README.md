@@ -107,7 +107,7 @@
 
 ---
 
-## 🛠 Teknoloji Yığını
+##  Teknoloji Yığını
 
 ### Frontend Framework
 ```
