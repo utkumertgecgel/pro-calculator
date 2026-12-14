@@ -42,7 +42,7 @@
 
 ---
 
-## 🌟 Genel Bakış
+##  Genel Bakış
 
 **Angular Hesap Makinesi Pro**, günlük ve bilimsel hesaplama ihtiyaçları için tasarlanmış profesyonel, üretime hazır çok modlu bir hesap makinesi web uygulamasıdır. En son Angular 19 standalone bileşen mimarisi ve Material Design 3 ile inşa edilmiş olup, kesintisiz tema geçişi ve responsive tasarım sunan şık, modern bir arayüze sahiptir.
 
