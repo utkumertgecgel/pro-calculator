@@ -2,7 +2,7 @@
   <img src="docs/assets/logo.svg" alt="Angular Hesap Makinesi Pro" width="120" />
 </p>
 
-<h1 align="center">🧮 Angular Hesap Makinesi Pro</h1>
+<h1 align="center"> Angular Hesap Makinesi Pro</h1>
 
 <p align="center">
   <strong>Profesyonel Çok Modlu Hesap Makinesi Uygulaması</strong><br>
