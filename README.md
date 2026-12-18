@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/logo.svg" alt="Angular Hesap Makinesi Pro" width="120" />
+  <img src="docs/assets/logo.svg" alt="Hesap Makinesi Pro" width="120" />
 </p>
 
 <h1 align="center"> Angular Hesap Makinesi Pro</h1>
